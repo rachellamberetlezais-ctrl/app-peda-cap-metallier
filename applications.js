@@ -112,5 +112,27 @@ window.APPLICATIONS = [
   "description": "Mesurer le pH de solutions utilisées en métallerie, distinguer acide, neutre et basique et repérer les précautions de sécurité.",
   "lien": "./applications/A1S4P1/index.html",
   "publication": "2026-11-10T13:30:00+04:00"
+},
+{
+  "code": "A1S5M1",
+  "annee": 1,
+  "semaine": 5,
+  "discipline": "M",
+  "activite": 1,
+  "titre": "Équations ax + b = c et répartition des barreaux",
+  "description": "Modéliser une répartition avec n + 1 jours libres.",
+  "lien": "./applications/A1S5M1/index.html",
+  "publication": "2026-12-03T08:00:00+04:00"
+},
+{
+  "code": "A1S5M2",
+  "annee": 1,
+  "semaine": 5,
+  "discipline": "M",
+  "activite": 2,
+  "titre": "Longueurs, périmètres et optimisation de découpe",
+  "description": "Calculer un contour utile en distinguant 3 et 4 côtés.",
+  "lien": "./applications/A1S5M2/index.html",
+  "publication": "2026-12-04T12:45:00+04:00"
 }
 ];
