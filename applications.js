@@ -134,5 +134,16 @@ window.APPLICATIONS = [
   "description": "Calculer un contour utile en distinguant 3 et 4 côtés.",
   "lien": "./applications/A1S5M2/index.html",
   "publication": "2026-12-04T12:45:00+04:00"
+},
+{
+  "code": "A1S5P1",
+  "annee": 1,
+  "semaine": 5,
+  "discipline": "P",
+  "activite": 1,
+  "titre": "Dilution et sécurité des solutions d’atelier",
+  "description": "Calculer les dilutions, choisir la verrerie et repérer les précautions des solutions d’atelier.",
+  "lien": "./applications/A1S5P1/index.html",
+  "publication": "2026-12-03T07:45:00+04:00"
 }
 ];
