@@ -1,5 +1,21 @@
 (() => {
   'use strict';
+  // Publications récentes en tête ; à venir ensuite, dans l’ordre d’ouverture.
+  function orderActivities(apps, now) {
+    const date = app => {
+      const value = Date.parse(app.publication);
+      return Number.isFinite(value) ? value : -Infinity;
+    };
+    const group = app => app.formateurSeulement === true ? 2 : date(app) > now ? 1 : 0;
+    return apps.slice().sort((a, b) => {
+      const difference = group(a) - group(b);
+      if (difference) return difference;
+      const first = date(a), second = date(b);
+      if (first === second) return 0;
+      return group(a) === 0 ? (first > second ? -1 : 1) : (first < second ? -1 : 1);
+    });
+  }
+
   // Verrou pédagogique seulement : le code et les fichiers sont publics.
   // Clé distincte de Coiffure ; aucune donnée nominative n'est enregistrée.
   let accessRole = 'apprenant';
@@ -52,7 +68,7 @@
       return;
     }
     document.getElementById('discipline-title').textContent = titles[key];
-    const selected = applications.filter(app => app.discipline === key && (accessRole === 'formateur' || isPublished(app, now)));
+    const selected = orderActivities(applications, now).filter(app => app.discipline === key && (accessRole === 'formateur' || isPublished(app, now)));
     document.getElementById('discipline-description').textContent = selected.length
       ? 'Choisis une activité pour commencer.' : 'Ton espace est prêt à accueillir les prochaines activités.';
     catalogue.replaceChildren();
